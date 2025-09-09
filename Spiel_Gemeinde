@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christliches Werwolf-Spiel</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    background: #fdf6e3;
+  }
+  h1 {
+    color: #2c3e50;
+  }
+  button {
+    font-size: 1.5em;
+    padding: 15px 25px;
+    margin: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+    transition: background 0.3s;
+  }
+  button:hover {
+    background-color: #2980b9;
+  }
+  #role {
+    font-size: 2em;
+    margin-top: 30px;
+    color: #e74c3c;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<h1>Christliches Werwolf-Spiel</h1>
+<p>Klicke auf den Button, um deine Rolle zu ziehen:</p>
+<button onclick="drawRole()">Karte ziehen</button>
+
+<div id="role"></div>
+
+<script>
+// Rollenliste – hier anpassen
+let roles = ["Pharisäer", "Gemeindemitglied", "Gemeindemitglied", "Engel"];
+
+function drawRole() {
+    // Zufällige Rolle wählen
+    let index = Math.floor(Math.random() * roles.length);
+    let role = roles[index];
+    
+    // Rolle anzeigen
+    document.getElementById("role").innerText = "Deine Rolle: " + role;
+}
+</script>
+
+</body>
+</html>
